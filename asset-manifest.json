@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/pravin-portfolio/static/css/main.b3d32337.css",
-    "main.js": "/pravin-portfolio/static/js/main.51b5f259.js",
+    "main.css": "/pravin-portfolio/static/css/main.e00c1377.css",
+    "main.js": "/pravin-portfolio/static/js/main.979d47cd.js",
     "static/js/453.641fba00.chunk.js": "/pravin-portfolio/static/js/453.641fba00.chunk.js",
     "static/media/profile.jpg": "/pravin-portfolio/static/media/profile.cb6b55d702204ba58268.jpg",
     "index.html": "/pravin-portfolio/index.html",
-    "main.b3d32337.css.map": "/pravin-portfolio/static/css/main.b3d32337.css.map",
-    "main.51b5f259.js.map": "/pravin-portfolio/static/js/main.51b5f259.js.map",
+    "main.e00c1377.css.map": "/pravin-portfolio/static/css/main.e00c1377.css.map",
+    "main.979d47cd.js.map": "/pravin-portfolio/static/js/main.979d47cd.js.map",
     "453.641fba00.chunk.js.map": "/pravin-portfolio/static/js/453.641fba00.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b3d32337.css",
-    "static/js/main.51b5f259.js"
+    "static/css/main.e00c1377.css",
+    "static/js/main.979d47cd.js"
   ]
 }
