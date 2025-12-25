@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pravin-portfolio/static/css/main.2c166c85.css",
+    "main.js": "/pravin-portfolio/static/js/main.f6b6edbc.js",
+    "static/js/453.641fba00.chunk.js": "/pravin-portfolio/static/js/453.641fba00.chunk.js",
+    "index.html": "/pravin-portfolio/index.html",
+    "main.2c166c85.css.map": "/pravin-portfolio/static/css/main.2c166c85.css.map",
+    "main.f6b6edbc.js.map": "/pravin-portfolio/static/js/main.f6b6edbc.js.map",
+    "453.641fba00.chunk.js.map": "/pravin-portfolio/static/js/453.641fba00.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2c166c85.css",
+    "static/js/main.f6b6edbc.js"
+  ]
+}
